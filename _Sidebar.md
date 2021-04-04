@@ -1,1 +1,1 @@
-sidebar example
+another sidebar
